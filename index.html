@@ -1,0 +1,171 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>My Clean One-Page Site</title>
+      <style>
+        /* CSS VARIABLES: Change colors here and they update everywhere automatically */
+        :root {
+        --bg-color: #e1af77;       /* Light, clean background */
+        --text-color: #1e293b;     /* Dark slate for easy reading */
+        --accent-color: #2563eb;   /* Modern blue for links and buttons */
+        --card-bg: #ffffff;        /* White background for the main container */
+        }
+        
+        /* GLOBAL STYLES */
+        body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        margin: 0;
+        padding: 40px 20px;
+        }
+        
+        /* THE CONTAINER: Centers the content and limits width so it looks great on desktop */
+        .container {
+        max-width: 650px;
+        margin: 0 auto;
+        background-color: var(--card-bg);
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        
+        /* TYPOGRAPHY */
+        h1 {
+        font-size: 2.5rem;
+        margin-top: 0;
+        color: var(--text-color);
+        letter-spacing: -0.05em;
+        }
+        
+        h2 {
+        font-size: 1.5rem;
+        margin-top: 40px;
+        border-bottom: 2px solid var(--bg-color);
+        padding-bottom: 8px;
+        }
+        
+        p {
+        font-size: 1.1rem;
+        margin-bottom: 24px;
+        }
+        
+        /* LINKS & BUTTONS */
+        a {
+        color: var(--accent-color);
+        text-decoration: none;
+        font-weight: 500;
+        }
+        
+        a:hover {
+        text-decoration: underline;
+        }
+        
+        .btn {
+        display: inline-block;
+        background-color: var(--accent-color);
+        color: white;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        margin-top: 10px;
+        }
+        
+        .btn:hover {
+        background-color: #1d4ed8; /* Slightly darker blue on hover */
+        text-decoration: none;
+        color: white;
+        }
+        /* Images */
+        .wrap-img-left {
+            float: left;            /* Pushes the image to the left and wraps text to the right */
+            width: 150px;           /* Sets a clean, standard width for the photo */
+            height: auto;           /* Keeps the image proportions perfect */
+            margin-right: 20px;     /* Adds a gap so the text doesn't touch the image right side */
+            margin-bottom: 10px;    /* Adds a gap below the image */
+            border-radius: 8px;     /* Optional: Gives the image nice rounded corners */
+        }
+        .wrap-img-right {
+            float: right;            /* Pushes the image to the right and wraps text to the right */
+            width: 150px;           /* Sets a clean, standard width for the photo */
+            height: auto;           /* Keeps the image proportions perfect */
+            margin-left: 20px;     /* Adds a gap so the text doesn't touch the image right side */
+            margin-bottom: 10px;    /* Adds a gap below the image */
+            border-radius: 8px;     /* Optional: Gives the image nice rounded corners */
+        }
+/* Add a black background color to the top navigation */
+.topnav {
+  background-color: #e1af77;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #dea946;
+  color: black;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #774602;
+  color: white;
+}
+      </style>
+    </head>
+    <body>
+        <div class="topnav">
+        <a class="active" href="#home">Home</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+        </div>
+      
+        <div class="container">
+        
+        <!-- HEADER SECTION -->
+        <header>
+  	<h1>Hi, I'm Jane Doe</h1>
+  	<p>Welcome to my hand-coded corner of the internet. I traded heavy website builders for pure HTML and CSS, and it feels great.</p>
+        </header>
+        
+        <!-- ABOUT SECTION -->
+        <main>
+  	<h2>About Me</h2>
+    <img src="./smiling.PNG" style="width: 100px;" alt="My Image" class="wrap-img-left">
+  	<p>This is a single-page website layout. It is lightweight, fast, secure, and 
+        completely free to host using GitHub Pages. You can add as many paragraphs 
+        or sections here as you want.</p>
+        <p>I love it!</p>
+  	
+  	<h2>My Services</h2>
+  	<p>If you need to display your work, skills, or business offerings, you can list 
+        them cleanly right here using standard paragraph blocks.</p>
+
+   	<h2>Life Style</h2>
+    <img src="./writing2.PNG" style="width: 100px;" alt="My Office" class="wrap-img-right">
+  	<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel optio quia a, labore 
+        natus sint consectetur nobis ducimus repudiandae, numquam molestias error. 
+        Aperiam cupiditate illum laboriosam? Amet distinctio perspiciatis vero.
+        </p>
+
+  	<!-- CALL TO ACTION BUTTON -->
+  	<a href="mailto:your-email@example.com" class="btn">Get In Touch!</a>
+        </main>
+        
+      </div>
+      
+    </body>
+  </html>
